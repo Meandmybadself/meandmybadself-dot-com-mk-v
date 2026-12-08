@@ -37,7 +37,7 @@
 /* Light mode — softened palette; highlight accents stay consistent */
 @media (prefers-color-scheme: light) {
   :root {
-    --color-bg: #E8E8E8;
+    --color-bg: #EBEBEB;
     --color-surface: #f5f5f5;
     --color-border: #cccccc;
     --color-text: #111111;
